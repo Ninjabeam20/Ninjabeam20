@@ -1,4 +1,4 @@
-# Hi 👋 I'm Utkarsh Gupta
+# Hi , I'm Utkarsh Gupta
 
 💻 **Full-time Coder | Part-time Jack of All Trades**
 
